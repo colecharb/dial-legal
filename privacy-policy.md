@@ -1,7 +1,7 @@
 # Privacy Policy
 
-**Effective date:** 2026-11-08
-**Last updated:** 2026-11-11
+**Effective date:** 2026-11-28
+**Last updated:** 2026-11-28
 
 This Privacy Policy explains what information dial collects, why, who we share it with, and what you can do about it. We've tried to write it plainly. If something is unclear, email us at [dial@16g.ca](mailto:dial@16g.ca).
 
@@ -14,6 +14,7 @@ dial is operated by **Sixteen Grams**, a corporation registered in Ontario, Cana
 - We collect the minimum we need to run the app: your account info, what you log (brews, coffees, equipment), and basic device/version info on app launch.
 - Most of what you post in dial — brews, ratings, brew notes, usernames — is **visible to other users by default**. Don't put anything in your brews you wouldn't want public.
 - We don't sell your data and we don't run advertising. We do use one product-analytics tool (PostHog, hosted in the EU) on the iOS and Android apps to understand how dial is used — details below. The web app doesn't send anything to PostHog. You can opt out at any time by emailing us.
+- If you add a coffee by photographing its bag, the photo is sent to Anthropic, whose AI model reads the label for us. We don't keep the photo.
 - When you open a roaster's or coffee's website from dial, we count the visit, tied to your account unless you've opted out of analytics. Roasters only ever see totals, never who visited.
 - Your data is stored with Supabase in the United States (Ohio).
 - You can delete your account at any time from inside the app.
@@ -34,6 +35,7 @@ Anything you log or create in dial, including:
 
 - Brews: ratings, notes, recipes, weights, brew times, TDS/EY measurements
 - Coffees, roasters, grinders, brewers, burrs you add
+- Photos of coffee bags, if you choose to add a coffee from a photo (see "Bag photos" below)
 - Your cellar (what coffees you have, when you got them, when you froze/unfroze them, optional cost and notes — cost and notes stay private)
 - Equipment usage records
 - App settings and preferences
@@ -61,6 +63,15 @@ Visits through `dial.16g.ca/go/...` links (for example, one someone shared with 
 
 We use these counts to show roasters how many people went on to their site, and keep your user ID with a visit for our own analysis of how dial is used. Roasters only ever see totals, never who visited.
 
+### Bag photos
+
+When you add a coffee to the catalogue, you can photograph its bag, or pick a photo of it, instead of typing the details. dial shrinks the photo on your device and sends it through our server to Anthropic, whose Claude model reads the label (the coffee's name, roaster, origin, process, varieties, roast intent, roast date and weight) and fills in the form for you to check before saving.
+
+- **We don't store the photo.** It passes through our server to Anthropic and is discarded once the label is read. Anthropic deletes API inputs within 30 days, unless its automated safety systems flag a request as violating its usage policy, in which case it may keep it for up to 2 years. Anthropic doesn't use API inputs to train its models.
+- **Point the camera at the bag.** Anything else in the frame is sent too, so avoid capturing people or personal documents.
+- We record that a read happened (when, which model read it, how long it took, whether it worked, and its size in tokens), tied to your account, to limit how many reads one account can make and to track our costs. We don't keep what the label said unless you save the coffee.
+- This is optional. You can always type the coffee in instead.
+
 ## Product analytics
 
 On the **iOS and Android apps only**, we use [PostHog](https://posthog.com) (the `posthog-react-native` library) to understand how dial is used so we can improve it. Events are sent to PostHog's **EU cloud** (`eu.i.posthog.com`), which keeps the event data in the EU. PostHog Inc. is a US company; see "International data transfers" below. The **web app doesn't send anything to PostHog**; like the mobile apps, it does record link visits (see "Link visits" above).
@@ -82,6 +93,7 @@ On the **iOS and Android apps only**, we use [PostHog](https://posthog.com) (the
 ## How we use your information
 
 - To run the app and let you log and review your coffee
+- To read coffee bag labels when you add a coffee from a photo
 - To authenticate you and keep your account secure
 - To enforce minimum supported app versions and deliver over-the-air updates
 - To respond to support requests
@@ -115,6 +127,7 @@ dial uses a small number of service providers ("processors") to operate. They pr
 - **Apple** — Sign in with Apple, App Store distribution, push notification infrastructure (if/when used).
 - **Google** — Google Play distribution (when available).
 - **Expo / EAS** — over-the-air updates and app build distribution.
+- **Anthropic** — reads coffee bag labels when you add a coffee from a photo. Photos are sent to Anthropic's API (USA) and not stored by dial. See Anthropic's [privacy policy](https://www.anthropic.com/legal/privacy) and [commercial terms](https://www.anthropic.com/legal/commercial-terms).
 
 If we add new processors in a way that materially changes how your data is handled, we'll update this policy.
 
@@ -124,11 +137,14 @@ Because our database is hosted in the United States, your data is transferred fr
 
 Our analytics provider, PostHog, stores event data in its EU (Frankfurt) cloud, but PostHog Inc. is a US company and may access that data from the US under its data processing agreement.
 
+Bag photos you choose to send are processed by Anthropic in the United States.
+
 ## How long we keep your data
 
 - **Account and content data** — until you delete your account. When you delete your account, your authentication record and personal data are deleted; coffees, roasters, and equipment you added that are referenced by other users' brews are kept (your name is dissociated from them).
 - **Session telemetry** (IP, user agent, version) — retained indefinitely for now to support debugging and version enforcement. We may shorten this in the future and will update this policy if we do.
 - **Link visits** — kept with no set end date for now, as part of the counts roasters see. When you delete your account, your user ID is removed from them.
+- **Bag photo reads** — the record of each read (time, model, outcome, duration and token counts, not the photo or the label's text) is kept with your account and deleted with it.
 
 ## Your rights
 
