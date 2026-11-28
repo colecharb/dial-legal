@@ -2,6 +2,10 @@
 
 This file tracks material changes to dial's privacy policy and terms of service. Editorial fixes (typos, formatting) are not always listed.
 
+## 2026-11-28 — Bag photos
+
+- **Privacy Policy:** disclose that a coffee can be added from a photo of its bag, which is sent to Anthropic to read the label and isn't stored by dial; Anthropic's retention (deleted within 30 days, up to 2 years if flagged by its safety systems) and that it doesn't train on API inputs; that each read is recorded with your account (time, model, outcome, duration, token counts) for rate limits and costs; and Anthropic as a processor in the USA.
+
 ## 2026-11-11 — Contact address
 
 - **Privacy Policy** and **Terms of Service:** the contact address is now `dial@16g.ca` (was `dial.brews@gmail.com`).
