@@ -15,7 +15,7 @@ dial is operated by **Sixteen Grams**, a corporation registered in Ontario, Cana
 - Most of what you post in dial — brews, ratings, brew notes, usernames — is **visible to other users by default**. Don't put anything in your brews you wouldn't want public.
 - We don't sell your data and we don't run advertising. We do use one product-analytics tool (PostHog, hosted in the EU) on the iOS and Android apps to understand how dial is used — details below. The web app doesn't send anything to PostHog. You can opt out at any time by emailing us.
 - If you add a coffee by photographing its bag, the photo is sent to Anthropic, whose AI model reads the label for us. We don't keep the photo.
-- If you connect an AI assistant such as Claude or ChatGPT to dial, it can read your own dial data, including your private cellar cost and notes, until you disconnect it. It can't change anything.
+- If you connect an AI assistant such as Claude or ChatGPT to dial (an early access feature), it can read your own dial data, including your private cellar cost and notes, until you disconnect it. It can't change anything.
 - When you open a roaster's or coffee's website from dial, we count the visit, tied to your account unless you've opted out of analytics. Roasters only ever see totals, never who visited.
 - Your data is stored with Supabase in the United States (Ohio).
 - You can delete your account at any time from inside the app.
@@ -75,7 +75,7 @@ When you add a coffee to the catalogue, you can photograph its bag, or pick a ph
 
 ### Connected AI assistants
 
-You can connect an AI assistant, such as Claude or ChatGPT, to your dial account so it can answer questions about your coffee. You start this from the assistant, sign in to dial on our website, and choose whether to allow it.
+You can connect an AI assistant, such as Claude or ChatGPT, to your dial account so it can answer questions about your coffee. You start this from the assistant, sign in to dial on our website, and choose whether to allow it. This is an early access feature (see "Purchases and early access features" in our Terms of Service).
 
 - **What it can read:** your own brews (coffees, equipment, grind settings, recipes, measurements, ratings and notes), your cellar (bags, roast and freeze dates, amounts, cost and notes, including the cost and notes that are private from other dial users), your equipment, and your username and settings.
 - **What it can't do:** change or delete anything in dial, or read anyone else's private data.

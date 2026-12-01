@@ -1,7 +1,7 @@
 # Terms of Service
 
 **Effective date:** 2026-05-26
-**Last updated:** 2026-11-11
+**Last updated:** 2026-12-01
 
 These Terms govern your use of the dial app and any related services we offer. By creating an account or using dial, you agree to these Terms. If you don't agree, please don't use dial.
 
@@ -97,13 +97,15 @@ We can suspend or close your account if you breach these Terms, if required by l
 
 When your account is deleted, the licence you granted us in Section 4 ends for content tied solely to you, subject to Section 4's note about contributions to shared catalogues.
 
-## 12. Purchases (future)
+## 12. Purchases and early access features
 
 dial is free to use today. We may introduce paid features (such as a roaster subscription) in the future. When we do:
 
 - Purchases will have their own subscription terms presented at the point of purchase.
 - You must be **18 or older** to make a purchase.
 - Purchases made through Apple's App Store or Google Play are also subject to those platforms' terms, including their refund policies.
+
+**Early access features.** Some features, such as connecting an AI assistant to your dial account, are offered as early access. An early access feature may change, be limited, or be paused or ended, and may later become part of a paid plan. We'll tell you before a feature you use stops being free, and you won't be charged for anything unless you agree to its terms at that point.
 
 ## 13. Third-party platforms
 

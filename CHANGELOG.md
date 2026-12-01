@@ -4,7 +4,8 @@ This file tracks material changes to dial's privacy policy and terms of service.
 
 ## 2026-12-01 — Connected AI assistants
 
-- **Privacy Policy:** disclose that you can connect an AI assistant such as Claude or ChatGPT to your dial account; what it can read (your own brews, cellar including private cost and notes, equipment, username and settings) and that it can't change anything; that it handles your data under its own terms and isn't a processor of ours; what we record (the grant and its session) and how long; how to disconnect; and the connection page's session cookie. Replace the "no self-serve export" line with Profile → Export data.
+- **Terms of Service:** section 12 becomes "Purchases and early access features" and says early access features, such as connecting an AI assistant, may change, be limited, paused or ended, and may later become part of a paid plan, with notice before anything you use stops being free.
+- **Privacy Policy:** disclose, as an early access feature, that you can connect an AI assistant such as Claude or ChatGPT to your dial account; what it can read (your own brews, cellar including private cost and notes, equipment, username and settings) and that it can't change anything; that it handles your data under its own terms and isn't a processor of ours; what we record (the grant and its session) and how long; how to disconnect; and the connection page's session cookie. Replace the "no self-serve export" line with Profile → Export data.
 
 ## 2026-11-28 — Bag photos
 
