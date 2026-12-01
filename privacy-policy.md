@@ -1,7 +1,7 @@
 # Privacy Policy
 
-**Effective date:** 2026-11-28
-**Last updated:** 2026-11-28
+**Effective date:** 2026-12-01
+**Last updated:** 2026-12-01
 
 This Privacy Policy explains what information dial collects, why, who we share it with, and what you can do about it. We've tried to write it plainly. If something is unclear, email us at [dial@16g.ca](mailto:dial@16g.ca).
 
@@ -15,6 +15,7 @@ dial is operated by **Sixteen Grams**, a corporation registered in Ontario, Cana
 - Most of what you post in dial — brews, ratings, brew notes, usernames — is **visible to other users by default**. Don't put anything in your brews you wouldn't want public.
 - We don't sell your data and we don't run advertising. We do use one product-analytics tool (PostHog, hosted in the EU) on the iOS and Android apps to understand how dial is used — details below. The web app doesn't send anything to PostHog. You can opt out at any time by emailing us.
 - If you add a coffee by photographing its bag, the photo is sent to Anthropic, whose AI model reads the label for us. We don't keep the photo.
+- If you connect an AI assistant such as Claude or ChatGPT to dial, it can read your own dial data, including your private cellar cost and notes, until you disconnect it. It can't change anything.
 - When you open a roaster's or coffee's website from dial, we count the visit, tied to your account unless you've opted out of analytics. Roasters only ever see totals, never who visited.
 - Your data is stored with Supabase in the United States (Ohio).
 - You can delete your account at any time from inside the app.
@@ -72,6 +73,16 @@ When you add a coffee to the catalogue, you can photograph its bag, or pick a ph
 - We record that a read happened (when, which model read it, how long it took, whether it worked, and its size in tokens), tied to your account, to limit how many reads one account can make and to track our costs. We don't keep what the label said unless you save the coffee.
 - This is optional. You can always type the coffee in instead.
 
+### Connected AI assistants
+
+You can connect an AI assistant, such as Claude or ChatGPT, to your dial account so it can answer questions about your coffee. You start this from the assistant, sign in to dial on our website, and choose whether to allow it.
+
+- **What it can read:** your own brews (coffees, equipment, grind settings, recipes, measurements, ratings and notes), your cellar (bags, roast and freeze dates, amounts, cost and notes, including the cost and notes that are private from other dial users), your equipment, and your username and settings.
+- **What it can't do:** change or delete anything in dial, or read anyone else's private data.
+- **Where your data goes:** the assistant reads your data at your request and handles it under its own terms and privacy policy, not ours. It isn't a service provider of ours. The sign-in it uses to reach dial is held by the assistant's provider, not on your device.
+- **What we record:** that you allowed the assistant (which assistant and when), and the sign-in session it uses, so we can check every request still has your permission. Like any sign-in, the session notes the network address and software the assistant's servers connect from.
+- **Disconnecting:** email [dial@16g.ca](mailto:dial@16g.ca) and we'll revoke the assistant's access; from then on it can't read anything more. Removing dial in the assistant's settings also stops the assistant using it, but we aren't told, so to remove our record of the connection too, ask us. Signing out of the dial app doesn't disconnect it.
+
 ## Product analytics
 
 On the **iOS and Android apps only**, we use [PostHog](https://posthog.com) (the `posthog-react-native` library) to understand how dial is used so we can improve it. Events are sent to PostHog's **EU cloud** (`eu.i.posthog.com`), which keeps the event data in the EU. PostHog Inc. is a US company; see "International data transfers" below. The **web app doesn't send anything to PostHog**; like the mobile apps, it does record link visits (see "Link visits" above).
@@ -94,6 +105,7 @@ On the **iOS and Android apps only**, we use [PostHog](https://posthog.com) (the
 
 - To run the app and let you log and review your coffee
 - To read coffee bag labels when you add a coffee from a photo
+- To let an AI assistant you connect read your own data
 - To authenticate you and keep your account secure
 - To enforce minimum supported app versions and deliver over-the-air updates
 - To respond to support requests
@@ -131,6 +143,8 @@ dial uses a small number of service providers ("processors") to operate. They pr
 
 If we add new processors in a way that materially changes how your data is handled, we'll update this policy.
 
+AI assistants you connect to dial (see "Connected AI assistants") aren't on this list: they read your data because you asked them to, and handle it under their own terms.
+
 ## International data transfers
 
 Because our database is hosted in the United States, your data is transferred from Canada (and wherever else you live) to the US for storage and processing. Supabase, our processor, maintains Standard Contractual Clauses and equivalent safeguards for users in the EU, UK, and other regions where required.
@@ -145,13 +159,14 @@ Bag photos you choose to send are processed by Anthropic in the United States.
 - **Session telemetry** (IP, user agent, version) — retained indefinitely for now to support debugging and version enforcement. We may shorten this in the future and will update this policy if we do.
 - **Link visits** — kept with no set end date for now, as part of the counts roasters see. When you delete your account, your user ID is removed from them.
 - **Bag photo reads** — the record of each read (time, model, outcome, duration and token counts, not the photo or the label's text) is kept with your account and deleted with it.
+- **Connected assistants** — the record that you allowed an assistant, and its session, are kept until we revoke the connection at your request or you delete your account.
 
 ## Your rights
 
 You can:
 
 - **Access, correct, or delete your data.** Delete your account in-app under Profile → Delete Account. To access or correct other data, email us.
-- **Request an export of your data.** We don't yet have a self-serve export tool. Email [dial@16g.ca](mailto:dial@16g.ca) and we'll get you a machine-readable copy within **30 days**.
+- **Export your data.** In the app, go to Profile → Export data for a machine-readable copy. If you can't, email [dial@16g.ca](mailto:dial@16g.ca) and we'll send you one within **30 days**.
 - **Opt out of product analytics.** Email [dial@16g.ca](mailto:dial@16g.ca) and we'll turn off analytics on your account and delete any analytics data we hold about you in PostHog. Link visits you make from then on aren't tied to your account. (The web app doesn't send anything to PostHog.)
 - **Withdraw consent** to processing where consent is the legal basis. The simplest way to do this is to delete your account.
 - **Complain to a regulator.** In Canada, the Office of the Privacy Commissioner of Canada (priv.gc.ca). In the EU/UK, your local supervisory authority. In California, the California Privacy Protection Agency.
@@ -164,6 +179,8 @@ We don't charge for these requests. We may ask you to verify your identity befor
 - Supabase encrypts data at rest.
 - On mobile, your auth tokens are stored in the device's secure storage (iOS Keychain / Android Keystore via Expo SecureStore).
 - On the web app, your session is stored in the browser's `localStorage`, which is not encrypted and is accessible to scripts running in the page; this is standard for web sessions but carries the usual browser security risks.
+- When you sign in on our website to connect an AI assistant, that session is kept in a secure cookie that scripts on the page can't read, and only the connection page receives it.
+- A connected AI assistant gets read-only access that's checked on every request, and ends as soon as the connection is revoked.
 - No security is perfect. If we ever experience a breach that affects your data, we'll notify you and the relevant regulators as required by law.
 
 ## Children
