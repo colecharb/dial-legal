@@ -2,6 +2,11 @@
 
 This file tracks material changes to dial's privacy policy and terms of service. Editorial fixes (typos, formatting) are not always listed.
 
+## 2026-12-01 — Connected AI assistants
+
+- **Terms of Service:** section 12 becomes "Purchases and early access features" and says early access features, such as connecting an AI assistant, may change, be limited, paused or ended, and may later become part of a paid plan, with notice before anything you use stops being free.
+- **Privacy Policy:** disclose, as an early access feature, that you can connect an AI assistant such as Claude or ChatGPT to your dial account; what it can read (your own brews, cellar including private cost and notes, equipment, username and settings) and that it can't change anything; that it handles your data under its own terms and isn't a processor of ours; what we record (the grant and its session) and how long; how to disconnect; and the connection page's session cookie. Replace the "no self-serve export" line with Profile → Export data.
+
 ## 2026-11-28 — Bag photos
 
 - **Privacy Policy:** disclose that a coffee can be added from a photo of its bag, which is sent to Anthropic to read the label and isn't stored by dial; Anthropic's retention (deleted within 30 days, up to 2 years if flagged by its safety systems) and that it doesn't train on API inputs; that each read is recorded with your account (time, model, outcome, duration, token counts) for rate limits and costs; and Anthropic as a processor in the USA.
