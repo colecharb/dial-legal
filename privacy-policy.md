@@ -1,7 +1,7 @@
 # Privacy Policy
 
-**Effective date:** 2026-12-01
-**Last updated:** 2026-12-01
+**Effective date:** 2026-12-02
+**Last updated:** 2026-12-02
 
 This Privacy Policy explains what information dial collects, why, who we share it with, and what you can do about it. We've tried to write it plainly. If something is unclear, email us at [dial@16g.ca](mailto:dial@16g.ca).
 
@@ -78,6 +78,7 @@ When you add a coffee to the catalogue, you can photograph its bag, or pick a ph
 You can connect an AI assistant, such as Claude or ChatGPT, to your dial account so it can answer questions about your coffee. You start this from the assistant, sign in to dial on our website, and choose whether to allow it. This is an early access feature (see "Purchases and early access features" in our Terms of Service).
 
 - **What it can read:** your own brews (coffees, equipment, grind settings, recipes, measurements, ratings and notes), your cellar (bags, roast and freeze dates, amounts, cost and notes, including the cost and notes that are private from other dial users), your equipment, and your username and settings.
+- **Your account details:** to connect, the assistant's provider receives sign-in tokens from dial that carry your email address, your username, how you sign in to dial (email, Apple or Google) and, if you signed up with Apple or Google, the name and profile photo link that account shared with us.
 - **What it can't do:** change or delete anything in dial, or read anyone else's private data.
 - **Where your data goes:** the assistant reads your data at your request and handles it under its own terms and privacy policy, not ours. It isn't a service provider of ours. The sign-in it uses to reach dial is held by the assistant's provider, not on your device.
 - **What we record:** that you allowed the assistant (which assistant and when), and the sign-in session it uses, so we can check every request still has your permission. Like any sign-in, the session notes the network address and software the assistant's servers connect from.
