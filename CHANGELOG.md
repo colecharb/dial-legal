@@ -2,6 +2,10 @@
 
 This file tracks material changes to dial's privacy policy and terms of service. Editorial fixes (typos, formatting) are not always listed.
 
+## 2026-12-02 — Connected AI assistants: account details
+
+- **Privacy Policy:** say what a connected assistant's provider receives about your account in its sign-in tokens: your email address, username and sign-in method, and the name and profile photo link from Apple or Google if you signed up with one.
+
 ## 2026-12-01 — Connected AI assistants
 
 - **Terms of Service:** section 12 becomes "Purchases and early access features" and says early access features, such as connecting an AI assistant, may change, be limited, paused or ended, and may later become part of a paid plan, with notice before anything you use stops being free.
