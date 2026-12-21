@@ -1,7 +1,7 @@
 # Privacy Policy
 
-**Effective date:** 2026-12-02
-**Last updated:** 2026-12-02
+**Effective date:** 2026-12-21
+**Last updated:** 2026-12-21
 
 This Privacy Policy explains what information dial collects, why, who we share it with, and what you can do about it. We've tried to write it plainly. If something is unclear, email us at [dial@16g.ca](mailto:dial@16g.ca).
 
@@ -156,8 +156,8 @@ Bag photos you choose to send are processed by Anthropic in the United States.
 
 ## How long we keep your data
 
-- **Account and content data** — until you delete your account. When you delete your account, your authentication record and personal data are deleted; coffees, roasters, and equipment you added that are referenced by other users' brews are kept (your name is dissociated from them).
-- **Session telemetry** (IP, user agent, version) — retained indefinitely for now to support debugging and version enforcement. We may shorten this in the future and will update this policy if we do.
+- **Account and content data** — until you delete your account. When you delete your account, your authentication record, personal data, brews and cellar are deleted; coffees, roasters, and equipment you added to the shared catalogue are kept (your name is dissociated from them).
+- **Session telemetry** (IP, user agent, version) — retained to support debugging and version enforcement, and deleted when you delete your account. Records from launches while signed out are retained indefinitely for now. We may shorten this in the future and will update this policy if we do.
 - **Link visits** — kept with no set end date for now, as part of the counts roasters see. When you delete your account, your user ID is removed from them.
 - **Bag photo reads** — the record of each read (time, model, outcome, duration and token counts, not the photo or the label's text) is kept with your account and deleted with it.
 - **Connected assistants** — the record that you allowed an assistant, and its session, are kept until we revoke the connection at your request or you delete your account.
