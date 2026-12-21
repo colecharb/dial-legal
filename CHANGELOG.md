@@ -2,6 +2,10 @@
 
 This file tracks material changes to dial's privacy policy and terms of service. Editorial fixes (typos, formatting) are not always listed.
 
+## 2026-12-21 — Account deletion
+
+- **Privacy Policy:** say that deleting your account deletes your brews and your whole cellar, which were kept with no owner before, and your app-launch session records (IP, user agent, version); that session records from launches while signed out are still kept indefinitely for now; and that coffees, roasters, and equipment you added to the shared catalogue are still kept, without your name.
+
 ## 2026-12-02 — Connected AI assistants: account details
 
 - **Privacy Policy:** say what a connected assistant's provider receives about your account in its sign-in tokens: your email address, username and sign-in method, and the name and profile photo link from Apple or Google if you signed up with one.
